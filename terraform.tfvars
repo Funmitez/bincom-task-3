@@ -1,1 +1,0 @@
-  ami_id = "ami-0f00d706c4a80fd93" # Amazon Linux 2 AMI in us-east-1
